@@ -1,0 +1,33 @@
+{
+ "n": 3586,
+ "name": "Backup & Photo Archive Light Calculator",
+ "function": "works the light for archived photos: exposure value, ISO stops and equivalent aperture/shutter pairs",
+ "palette": "#94a3b8",
+ "layout": "split",
+ "port": 35860,
+ "defaults": [
+  5.6,
+  250.0,
+  200.0,
+  0.0
+ ],
+ "result": [
+  12.94,
+  1.0,
+  122.5,
+  5.6
+ ],
+ "inputs": [
+  "Aperture (f-number)",
+  "Shutter (1/x s, enter x)",
+  "ISO",
+  "ND filter (stops)"
+ ],
+ "outputs": [
+  "Exposure value EV (ISO 100)",
+  "ISO stops above 100",
+  "Equivalent shutter at f/8 (1/x)",
+  "Equivalent aperture at 1/250 (f)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"38\" width=\"88\" height=\"58\" rx=\"6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"8\"/><path d=\"M16 38 L28 18 H92 L104 38 M44 66 H76\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\"/></svg>"
+}
