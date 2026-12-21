@@ -1,0 +1,10 @@
+name: ara3586
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Backup & Photo Archive Light Calculator — works the light for archived photos: exposure value, ISO stops and equivalent aperture/shutter pairs (ARA 3586, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3586:
+    main: src/main.cr
